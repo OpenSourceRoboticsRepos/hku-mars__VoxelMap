@@ -110,7 +110,8 @@ consumes a deep subscriber queue, so no scans are dropped at either rate.
 ## How to reproduce
 
 ```
-cd /data/ecervera/OSRR/RAL/2022/repos/hku-mars__VoxelMap
+git clone -b osrr-replication https://github.com/OpenSourceRoboticsRepos/hku-mars__VoxelMap.git
+cd hku-mars__VoxelMap
 docker build --progress=plain -t osrr/hku-mars__voxelmap:demo .
 docker run --rm --name osrr_voxelmap -e ROS_DOMAIN_ID=236 \
   -v /data/ecervera/replication_scratch/hku-mars__VoxelMap/dl:/data \
