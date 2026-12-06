@@ -1,0 +1,6 @@
+<launch>
+  <!-- Headless VoxelMap on KITTI (no RViz); same as launch/mapping_velodyne.launch with a demo config. -->
+  <arg name="config" default="/demo/velodyne_kitti_demo.yaml" />
+  <rosparam command="load" file="$(arg config)" />
+  <node pkg="voxel_map" type="voxel_mapping_odom" name="voxel_mapping_odom" output="screen" required="true"/>
+</launch>
